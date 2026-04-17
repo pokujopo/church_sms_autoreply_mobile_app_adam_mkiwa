@@ -1,0 +1,67 @@
+ "📱 Muundo wa Kisasa wa App ya SMS AutoReply
+
+🔑 Vipengele vya Msingi
+- Keyword-based AutoReply  
+  - App itatambua maneno maalum (keywords) na kutuma majibu yaliyowekwa tayari.  
+  - Mfano: mtu akituma “Huduma” → App inajibu “Huduma zetu ni…”  
+
+- SMS Scheduler  
+  - Uwezo wa kupanga SMS zitumwe kwa tarehe na muda maalum.  
+  - Mfano: kutuma ujumbe wa kumbusho kwa vijana wa kanisa saa 2:00 usiku.  
+
+- Call Reject Mode  
+  - Kukataa simu na kutuma SMS ya moja kwa moja (auto-reply).  
+  - Mfano: “Samahani, niko kwenye ibada. Nitakupigia baadaye.”  
+
+- SMS Logs  
+  - Rekodi ya SMS zote zilizotumwa na kupokelewa.  
+  - Inaonyesha tarehe, muda, namba, na hali (imetumwa/imepokelewa).  
+
+- Forwarding Text (Group & Individual)  
+  - SMS inaweza kusafirishwa kwa mtu mmoja au kundi kulingana na keyword.  
+  - Mfano: keyword “Youth” → ujumbe unapelekwa kwa kundi la vijana pekee.  
+
+- Independent SMS Sending  
+  - Kutuma SMS moja kwa moja bila kupitia kwenye default phone text app.  
+  - Inafanya kazi kama mfumo wa ndani (in-app messaging).  
+
+- Contacts Management  
+  - Kupokea na kuhifadhi majina na namba mpya.  
+  - Orodha ya “Registered Contacts” na “Guests” (wageni).  
+  - Option ya kufungulia au kufungia wageni.  
+
+🚀 Vipengele vya Kisasa Zaidi
+- Smart Dashboard  
+  - Muonekano wa kisasa (Material Design / Dark & Light Mode).  
+  - Charts na graphs kuonyesha SMS usage, top keywords, na call rejections.  
+
+- Cloud Backup & Sync  
+  - SMS logs na contacts zinaweza kuhifadhiwa kwenye cloud (Google Drive/OneDrive).  
+  - Hii inalinda data na kurahisisha uhamisho kati ya simu.  
+
+- Multi-language Support  
+  - Kiswahili na Kiingereza (na lugha zingine).  
+
+- Security & Privacy  
+  - PIN / Fingerprint lock kwa app.  
+  - Encryption ya SMS logs na contacts.  
+
+- Custom Templates  
+  - Uwezo wa kuandaa templates za SMS (mfano: “Shukrani kwa huduma yako”).  
+  - Templates zinaweza kuunganishwa na keywords.  
+
+- AI Smart Reply (Optional)  
+  - AutoReply inaweza kutumia AI kutengeneza majibu ya haraka kulingana na ujumbe uliopokelewa.  
+
+🛠️ Teknolojia ya Kutumia
+- Frontend: Flutter / React Native (cross-platform Android & iOS)  
+- Backend: Firebase / SQLite (kwa logs na contacts)  
+- SMS & Call APIs: Android Telephony API, SMS Manager, Call State Listener  
+- UI/UX: Material Design, Dark Mode, Icon sets za kisasa  
+
+📊 Mfano wa Flow
+1. Mtu anatuma SMS → App inascan keyword.  
+2. Keyword inalingana → App inatuma AutoReply au Forward.  
+3. Ikiwa ni simu → Call reject mode inafanya kazi na kutuma SMS.  
+4. Logs zinahifadhiwa → Dashboard inaonyesha rekodi.  
+5. Contacts → Wageni wanaweza kufunguliwa au kufungiwa kulingana na settings."

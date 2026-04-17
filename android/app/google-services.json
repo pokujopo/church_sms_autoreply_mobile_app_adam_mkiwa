@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "1013271508435",
+    "project_id": "auto-reply-e6b11",
+    "storage_bucket": "auto-reply-e6b11.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1013271508435:android:57eba7fece33b12da9ab26",
+        "android_client_info": {
+          "package_name": "com.example.church_sms_auto_reply"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1013271508435-rabb22u1mf4mbcicq6livru5efq98ibk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.church_sms_auto_reply",
+            "certificate_hash": "68b6241581f0871bcf6eb96a20d4d5855dcac8c9"
+          }
+        },
+        {
+          "client_id": "1013271508435-t8v5bpeouof3nt59g986iqlpj19sg78l.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.church_sms_auto_reply",
+            "certificate_hash": "762de90c4db99501ccea83f7dec83c171065b9fa"
+          }
+        },
+        {
+          "client_id": "1013271508435-4gd32oo1es51u31262n3okm49b9f2v10.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBiy06dMj8ctOTG5FRVEjCo-rEOe55qbxQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1013271508435-4gd32oo1es51u31262n3okm49b9f2v10.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
